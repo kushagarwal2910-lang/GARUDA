@@ -101,6 +101,8 @@ Calculate the average tropospheric NO2 column density over the Jamnagar industri
 🌾 4. Agricultural Drought & Thermal Stress (GEE Engine)
 Analyze the land surface temperature (LST) and drought conditions in the Punjab agricultural belt (75.0, 30.5, 75.5, 31.0) for May 2024 using Landsat thermal data to assess crop yield risks.
 
+5. Link of the PDF file which contains several Queries and its respective responses tested on Garuda : [Google Doc](https://docs.google.com/document/d/1g2Riog9GrgiY6QGYpWl5IU6nxKYb5Ih6K3K-1xy8A8Q/edit?usp=sharing)
+
 ### File
 ```text
 GARUDA-main/
