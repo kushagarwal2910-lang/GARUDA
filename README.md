@@ -104,10 +104,15 @@ Analyze the land surface temperature (LST) and drought conditions in the Punjab 
 ### File
 GARUDA-main/
 ├── app.py                  # Core dual-engine orchestration & LangGraph DAG
+
 ├── README.md               # Production-grade technical documentation
+
 ├── architecture.png        # System architecture diagram (V1 - Core Router)
+
 ├── architecture-2.png      # Engine execution pipeline diagram
+
 ├── architecture 3.png      # Spatiotemporal tensor construction diagram
+
 ├── architecture-4.png      # End-to-end self-healing state graph (V2 - Dual Engine)
 ├── sucess-3.mp4            # Complete terminal run demo video
 └── garuda sucess.mp4       # Real-time execution proof video
