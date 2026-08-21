@@ -24,7 +24,7 @@
 ---
 
 ## 🏛️ Architecture Overview
-
+<img width="1006" height="814" alt="architecture-4" src="https://github.com/user-attachments/assets/d8653529-a69e-4b84-a0a4-5f2529762aa0" />
 Large Language Models fail catastrophically at raw geospatial arithmetic: they hallucinate coordinates, fabricate spectral reflectance values, and cannot compute against multi-gigabyte array grids. 
 
 GARUDA resolves this by decoupling spatial workloads into two specialized execution engines:
@@ -82,7 +82,9 @@ pip install -q earthengine-api pystac-client planetary-computer rasterio \
                terratorch "numpy==2.0.2"
 ```
 ### 3. Environment Variables
+
 GROQ_API_KEY = your_groq_api_key_here
+
 EARTHENGINE_PROJECT = your_gee_project_id
 
 ### Test Queries
