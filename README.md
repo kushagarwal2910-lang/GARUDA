@@ -113,6 +113,3 @@ GARUDA-main/
 ├── sucess-3.mp4            # Complete terminal run demo video 
 └── garuda sucess.mp4       # Real-time execution proof video
 ```
-
-### License
-Distributed under the MIT License. See LICENSE for more information.
