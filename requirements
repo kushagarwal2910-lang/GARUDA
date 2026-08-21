@@ -1,0 +1,11 @@
+earthengine-api
+pystac-client
+planetary-computer
+rasterio
+langchain
+langgraph
+langchain-core
+langchain-groq
+python-dotenv
+terratorch
+"numpy==2.0.2"
