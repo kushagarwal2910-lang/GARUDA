@@ -82,21 +82,10 @@ pip install -q earthengine-api pystac-client planetary-computer rasterio \
                terratorch "numpy==2.0.2"
 ```
 ### 3. Environment Variables
-Create a .env file in the root directory:
-
-Code snippet
-
 GROQ_API_KEY = your_groq_api_key_here
 EARTHENGINE_PROJECT = your_gee_project_id
 
-🚀 Usage & Sample Queries
-Run the GARUDA CLI:
-
-```bash
-python app.py
-```
-
-### Strategic Test Queries
+### Test Queries
 
 🌲 1. EUDR Supply Chain Deforestation Audit (STAC + Prithvi Engine)
 Perform a pixel-level classification and land-use change detection in the Rondonia region of the Amazon (-63.1, -10.6, -63.0, -10.5) for the year 2023 to assess EUDR supply-chain deforestation compliance using deep vision.
@@ -110,34 +99,5 @@ Calculate the average tropospheric NO2 column density over the Jamnagar industri
 🌾 4. Agricultural Drought & Thermal Stress (GEE Engine)
 Analyze the land surface temperature (LST) and drought conditions in the Punjab agricultural belt (75.0, 30.5, 75.5, 31.0) for May 2024 using Landsat thermal data to assess crop yield risks.
 
-### State Machine & Self-Healing Loop
-GARUDA manages execution states via a typed dictionary state schema in LangGraph:
-
-Self-Healing Logic:
-coder_tool outputs executable GEE script.
-
-gee_sandbox_tool executes in a sandboxed runtime.
-
-If an exception occurs, the edge router branches to query_enhancer with error_feedback.
-
-The LLM parses the runtime stack trace, fixes lambda expressions / masks, and re-executes.
-
-On success, data passes to statistics_model and output_enhancer.
-
-📂 Repository Structure
-garuda-geospatial/
-├── app.py                     # Main CLI entrypoint and LangGraph execution loop
-├── core/
-│   ├── router.py              # Master query classification and routing engine
-│   ├── gee_engine.py          # GEE code generator, sandbox, and self-healing loop
-│   ├── stac_engine.py         # STAC discovery, rasterio windowing, and tensor builder
-│   ├── prithvi_model.py       # NASA/IBM Prithvi-EO 2.0 ViT inference wrapper
-│   └── persona.py             # Scientific Persona prompt constraints
-├── assets/
-│   ├── architecture_dag.png   # Full system architecture diagram
-│   └── demo_execution.gif     # Terminal execution demo
-├── requirements.txt           # Dependency specifications
-├── .env.example               # Template environment variables
-└── README.md
-📜 License
+### License
 Distributed under the MIT License. See LICENSE for more information.
