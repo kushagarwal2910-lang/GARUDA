@@ -102,6 +102,7 @@ Calculate the average tropospheric NO2 column density over the Jamnagar industri
 Analyze the land surface temperature (LST) and drought conditions in the Punjab agricultural belt (75.0, 30.5, 75.5, 31.0) for May 2024 using Landsat thermal data to assess crop yield risks.
 
 ### File
+```text
 GARUDA-main/
 ├── app.py                  # Core dual-engine orchestration & LangGraph DAG 
 ├── README.md               # Production-grade technical documentation 
@@ -110,7 +111,8 @@ GARUDA-main/
 ├── architecture 3.png      # Spatiotemporal tensor construction diagram 
 ├── architecture-4.png      # End-to-end self-healing state graph (V2 - Dual Engine) 
 ├── sucess-3.mp4            # Complete terminal run demo video 
-└── garuda sucess.mp4       # Real-time execution proof video 
- 
+└── garuda sucess.mp4       # Real-time execution proof video
+```
+
 ### License
 Distributed under the MIT License. See LICENSE for more information.
